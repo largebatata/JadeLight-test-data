@@ -1,0 +1,217 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="jdlt-test-01" group-title="测试组一",测试频道 01
+http://media.example.com/jade-catalog/01/1.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-01" group-title="测试组一",测试频道 01
+http://media.example.com/jade-catalog/01/2.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-01" group-title="测试组一",测试频道 01
+http://media.example.com/jade-catalog/01/3.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-02" group-title="测试组一",测试频道 02
+http://media.example.com/jade-catalog/02/1.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-02" group-title="测试组一",测试频道 02
+http://media.example.com/jade-catalog/02/2.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-02" group-title="测试组一",测试频道 02
+http://media.example.com/jade-catalog/02/3.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-03" group-title="测试组一",测试频道 03
+http://media.example.com/jade-catalog/03/1.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-03" group-title="测试组一",测试频道 03
+http://media.example.com/jade-catalog/03/2.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-03" group-title="测试组一",测试频道 03
+http://media.example.com/jade-catalog/03/3.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-04" group-title="测试组一",测试频道 04
+http://media.example.com/jade-catalog/04/1.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-04" group-title="测试组一",测试频道 04
+http://media.example.com/jade-catalog/04/2.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-04" group-title="测试组一",测试频道 04
+http://media.example.com/jade-catalog/04/3.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-05" group-title="测试组一",测试频道 05
+http://media.example.com/jade-catalog/05/1.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-05" group-title="测试组一",测试频道 05
+http://media.example.com/jade-catalog/05/2.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-05" group-title="测试组一",测试频道 05
+http://media.example.com/jade-catalog/05/3.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-06" group-title="测试组一",测试频道 06
+http://media.example.com/jade-catalog/06/1.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-06" group-title="测试组一",测试频道 06
+http://media.example.com/jade-catalog/06/2.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-06" group-title="测试组一",测试频道 06
+http://media.example.com/jade-catalog/06/3.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-07" group-title="测试组一",测试频道 07
+http://media.example.com/jade-catalog/07/1.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-07" group-title="测试组一",测试频道 07
+http://media.example.com/jade-catalog/07/2.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-07" group-title="测试组一",测试频道 07
+http://media.example.com/jade-catalog/07/3.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-08" group-title="测试组一",测试频道 08
+http://media.example.com/jade-catalog/08/1.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-08" group-title="测试组一",测试频道 08
+http://media.example.com/jade-catalog/08/2.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-08" group-title="测试组一",测试频道 08
+http://media.example.com/jade-catalog/08/3.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-09" group-title="测试组一",测试频道 09
+http://media.example.com/jade-catalog/09/1.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-09" group-title="测试组一",测试频道 09
+http://media.example.com/jade-catalog/09/2.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-09" group-title="测试组一",测试频道 09
+http://media.example.com/jade-catalog/09/3.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-10" group-title="测试组一",测试频道 10
+http://media.example.com/jade-catalog/10/1.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-10" group-title="测试组一",测试频道 10
+http://media.example.com/jade-catalog/10/2.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-10" group-title="测试组一",测试频道 10
+http://media.example.com/jade-catalog/10/3.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-11" group-title="测试组一",测试频道 11
+http://media.example.com/jade-catalog/11/1.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-11" group-title="测试组一",测试频道 11
+http://media.example.com/jade-catalog/11/2.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-11" group-title="测试组一",测试频道 11
+http://media.example.com/jade-catalog/11/3.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-12" group-title="测试组一",测试频道 12
+http://media.example.com/jade-catalog/12/1.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-12" group-title="测试组一",测试频道 12
+http://media.example.com/jade-catalog/12/2.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-12" group-title="测试组一",测试频道 12
+http://media.example.com/jade-catalog/12/3.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-13" group-title="测试组二",测试频道 13
+http://media.example.com/jade-catalog/13/1.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-13" group-title="测试组二",测试频道 13
+http://media.example.com/jade-catalog/13/2.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-13" group-title="测试组二",测试频道 13
+http://media.example.com/jade-catalog/13/3.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-14" group-title="测试组二",测试频道 14
+http://media.example.com/jade-catalog/14/1.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-14" group-title="测试组二",测试频道 14
+http://media.example.com/jade-catalog/14/2.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-14" group-title="测试组二",测试频道 14
+http://media.example.com/jade-catalog/14/3.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-15" group-title="测试组二",测试频道 15
+http://media.example.com/jade-catalog/15/1.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-15" group-title="测试组二",测试频道 15
+http://media.example.com/jade-catalog/15/2.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-15" group-title="测试组二",测试频道 15
+http://media.example.com/jade-catalog/15/3.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-16" group-title="测试组二",测试频道 16
+http://media.example.com/jade-catalog/16/1.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-16" group-title="测试组二",测试频道 16
+http://media.example.com/jade-catalog/16/2.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-16" group-title="测试组二",测试频道 16
+http://media.example.com/jade-catalog/16/3.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-17" group-title="测试组二",测试频道 17
+http://media.example.com/jade-catalog/17/1.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-17" group-title="测试组二",测试频道 17
+http://media.example.com/jade-catalog/17/2.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-17" group-title="测试组二",测试频道 17
+http://media.example.com/jade-catalog/17/3.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-18" group-title="测试组二",测试频道 18
+http://media.example.com/jade-catalog/18/1.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-18" group-title="测试组二",测试频道 18
+http://media.example.com/jade-catalog/18/2.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-18" group-title="测试组二",测试频道 18
+http://media.example.com/jade-catalog/18/3.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-19" group-title="测试组二",测试频道 19
+http://media.example.com/jade-catalog/19/1.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-19" group-title="测试组二",测试频道 19
+http://media.example.com/jade-catalog/19/2.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-19" group-title="测试组二",测试频道 19
+http://media.example.com/jade-catalog/19/3.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-20" group-title="测试组二",测试频道 20
+http://media.example.com/jade-catalog/20/1.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-20" group-title="测试组二",测试频道 20
+http://media.example.com/jade-catalog/20/2.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-20" group-title="测试组二",测试频道 20
+http://media.example.com/jade-catalog/20/3.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-21" group-title="测试组二",测试频道 21
+http://media.example.com/jade-catalog/21/1.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-21" group-title="测试组二",测试频道 21
+http://media.example.com/jade-catalog/21/2.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-21" group-title="测试组二",测试频道 21
+http://media.example.com/jade-catalog/21/3.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-22" group-title="测试组二",测试频道 22
+http://media.example.com/jade-catalog/22/1.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-22" group-title="测试组二",测试频道 22
+http://media.example.com/jade-catalog/22/2.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-22" group-title="测试组二",测试频道 22
+http://media.example.com/jade-catalog/22/3.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-23" group-title="测试组二",测试频道 23
+http://media.example.com/jade-catalog/23/1.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-23" group-title="测试组二",测试频道 23
+http://media.example.com/jade-catalog/23/2.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-23" group-title="测试组二",测试频道 23
+http://media.example.com/jade-catalog/23/3.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-24" group-title="测试组二",测试频道 24
+http://media.example.com/jade-catalog/24/1.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-24" group-title="测试组二",测试频道 24
+http://media.example.com/jade-catalog/24/2.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-24" group-title="测试组二",测试频道 24
+http://media.example.com/jade-catalog/24/3.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-25" group-title="测试组三",测试频道 25
+http://media.example.com/jade-catalog/25/1.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-25" group-title="测试组三",测试频道 25
+http://media.example.com/jade-catalog/25/2.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-25" group-title="测试组三",测试频道 25
+http://media.example.com/jade-catalog/25/3.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-26" group-title="测试组三",测试频道 26
+http://media.example.com/jade-catalog/26/1.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-26" group-title="测试组三",测试频道 26
+http://media.example.com/jade-catalog/26/2.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-26" group-title="测试组三",测试频道 26
+http://media.example.com/jade-catalog/26/3.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-27" group-title="测试组三",测试频道 27
+http://media.example.com/jade-catalog/27/1.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-27" group-title="测试组三",测试频道 27
+http://media.example.com/jade-catalog/27/2.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-27" group-title="测试组三",测试频道 27
+http://media.example.com/jade-catalog/27/3.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-28" group-title="测试组三",测试频道 28
+http://media.example.com/jade-catalog/28/1.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-28" group-title="测试组三",测试频道 28
+http://media.example.com/jade-catalog/28/2.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-28" group-title="测试组三",测试频道 28
+http://media.example.com/jade-catalog/28/3.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-29" group-title="测试组三",测试频道 29
+http://media.example.com/jade-catalog/29/1.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-29" group-title="测试组三",测试频道 29
+http://media.example.com/jade-catalog/29/2.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-29" group-title="测试组三",测试频道 29
+http://media.example.com/jade-catalog/29/3.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-30" group-title="测试组三",测试频道 30
+http://media.example.com/jade-catalog/30/1.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-30" group-title="测试组三",测试频道 30
+http://media.example.com/jade-catalog/30/2.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-30" group-title="测试组三",测试频道 30
+http://media.example.com/jade-catalog/30/3.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-31" group-title="测试组三",测试频道 31
+http://media.example.com/jade-catalog/31/1.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-31" group-title="测试组三",测试频道 31
+http://media.example.com/jade-catalog/31/2.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-31" group-title="测试组三",测试频道 31
+http://media.example.com/jade-catalog/31/3.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-32" group-title="测试组三",测试频道 32
+http://media.example.com/jade-catalog/32/1.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-32" group-title="测试组三",测试频道 32
+http://media.example.com/jade-catalog/32/2.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-32" group-title="测试组三",测试频道 32
+http://media.example.com/jade-catalog/32/3.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-33" group-title="测试组三",测试频道 33
+http://media.example.com/jade-catalog/33/1.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-33" group-title="测试组三",测试频道 33
+http://media.example.com/jade-catalog/33/2.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-33" group-title="测试组三",测试频道 33
+http://media.example.com/jade-catalog/33/3.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-34" group-title="测试组三",测试频道 34
+http://media.example.com/jade-catalog/34/1.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-34" group-title="测试组三",测试频道 34
+http://media.example.com/jade-catalog/34/2.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-34" group-title="测试组三",测试频道 34
+http://media.example.com/jade-catalog/34/3.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-35" group-title="测试组三",测试频道 35
+http://media.example.com/jade-catalog/35/1.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-35" group-title="测试组三",测试频道 35
+http://media.example.com/jade-catalog/35/2.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-35" group-title="测试组三",测试频道 35
+http://media.example.com/jade-catalog/35/3.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-36" group-title="测试组三",测试频道 36
+http://media.example.com/jade-catalog/36/1.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-36" group-title="测试组三",测试频道 36
+http://media.example.com/jade-catalog/36/2.m3u8
+#EXTINF:-1 tvg-id="jdlt-test-36" group-title="测试组三",测试频道 36
+http://media.example.com/jade-catalog/36/3.m3u8
